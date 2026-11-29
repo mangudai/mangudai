@@ -1,5 +1,11 @@
 # Mangudai
 
+> [!NOTE]
+> **Historical snapshot — unmaintained**
+>
+> This repository preserves the state of the project when work stopped on **2018-07-10**. The parser, linter, npm package, and generated libraries are kept for historical reference; the project is not presented as actively maintained.
+> For current VS Code RMS support, see [Aoe2 RMS by T-West](https://marketplace.visualstudio.com/items?itemName=T-West.age2-rms) and [twestura/code-aoe2-rms](https://github.com/twestura/code-aoe2-rms).
+
 > AoE2 Random Map Scripting for humans
 
 JavaScript parser and linter for [Random Map Scripts](http://aok.heavengames.com/cgi-bin/forums/display.cgi?action=ct&f=28,42485,,30) (RMS) for the [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II) video game.
